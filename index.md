@@ -20,6 +20,10 @@ I am a Lecturer in the School of Mathematics and Statistics at Beijing Jiaotong 
 
 ## Publications
 
+- **Achieving Coordination in Non-Cooperative Joint Replenishment Games**  
+  Junjie Luo, Changjun Wang  
+  [Operations Research](https://pubsonline.informs.org/doi/abs/10.1287/opre.2025.1871) 2026 · WINE 2025 · [arXiv](https://arxiv.org/pdf/2510.10929)
+
 - **Fair and Efficient Multi-Resource Allocation for Cloud Computing: Beyond Dominant Resource Fairness**  
   Xiaohui Bei, Zihao Li, Junjie Luo  
   [Mathematics of Operations Research](https://pubsonline.informs.org/doi/10.1287/moor.2024.0714) 2026 · [WINE 2022](https://link.springer.com/chapter/10.1007/978-3-031-22832-2_10) · [arXiv](https://arxiv.org/pdf/2210.05237)
@@ -28,9 +32,9 @@ I am a Lecturer in the School of Mathematics and Statistics at Beijing Jiaotong 
   Robert Bredereck, Jiehua Chen, Dušan Knop, Junjie Luo, Rolf Niedermeier  
   [Games and Economic Behavior](https://doi.org/10.1016/j.geb.2026.02.006) 2026 · [AAAI 2020](https://ojs.aaai.org/index.php/AAAI/article/view/5550) · [arXiv](https://arxiv.org/pdf/1907.01375)
 
-- **Achieving Coordination in Non-Cooperative Joint Replenishment Games**  
-  Junjie Luo, Changjun Wang  
-  WINE 2025 · [arXiv](https://arxiv.org/pdf/2510.10929)
+- **Strategyproof Multi-Resource Allocation in Cloud Computing via Adaptive-Speed Fairness**  
+  Yunpeng Lou, Junjie Luo  
+  WINE 2026 · [arXiv](https://arxiv.org/abs/2609.38034v1)
 
 - **Computing Efficient Envy-Free Partial Allocations of Indivisible Goods**  
   Robert Bredereck, Andrzej Kaczmarczyk, Junjie Luo, Bin Sun  
